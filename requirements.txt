@@ -1,0 +1,10 @@
+```text
+    flask
+    requests
+    pandas
+    transformers
+    accelerate
+    bitsandbytes
+    pyngrok
+    torch
+    ```
